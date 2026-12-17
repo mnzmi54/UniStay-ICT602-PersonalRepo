@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="‹ Back"
+            android:backgroundTint="@color/white"
+            android:textColor="@color/navy_primary" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Report a Listing"
+            android:textColor="@color/navy_primary"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Property Name"
+            android:textColor="@color/dark_text"
+            android:layout_marginTop="20dp" />
+
+        <EditText
+            android:id="@+id/etPropertyName"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Enter property name"
+            android:background="@drawable/input_background"
+            android:padding="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Report Type"
+            android:textColor="@color/dark_text"
+            android:layout_marginTop="18dp" />
+
+        <Spinner
+            android:id="@+id/spReportType"
+            android:layout_width="match_parent"
+            android:layout_height="55dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textColor="@color/dark_text"
+            android:layout_marginTop="18dp" />
+
+        <EditText
+            android:id="@+id/etReportDescription"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Explain the issue..."
+            android:gravity="top"
+            android:background="@drawable/input_background"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="25dp"
+            android:text="SUBMIT REPORT"
+            android:backgroundTint="@color/navy_primary"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</ScrollView>

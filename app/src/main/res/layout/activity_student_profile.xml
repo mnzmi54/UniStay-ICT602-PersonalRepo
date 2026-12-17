@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:backgroundTint="@color/white"
+            android:text="‹ Back"
+            android:textColor="@color/navy_primary" />
+
+        <!-- Page Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Profile"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy_primary"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="5dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage your personal information and account settings."
+            android:textSize="14sp"
+            android:textColor="@color/grey_text"
+            android:layout_marginBottom="25dp" />
+
+        <!-- Profile Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/card_background"
+            android:padding="24dp"
+            android:elevation="3dp">
+
+            <!-- Profile Picture -->
+            <ImageView
+                android:id="@+id/ivProfilePicture"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/profile_circle"
+                android:scaleType="centerCrop"
+                android:background="@drawable/profile_circle"
+                android:contentDescription="Student profile picture" />
+
+            <!-- Profile Initial -->
+            <TextView
+                android:id="@+id/tvProfileInitial"
+                android:layout_width="85dp"
+                android:layout_height="85dp"
+                android:gravity="center"
+                android:text="S"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:background="@drawable/profile_circle"
+                android:visibility="gone" />
+
+            <!-- Upload Picture Button -->
+            <Button
+                android:id="@+id/btnUploadPhoto"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:layout_marginTop="10dp"
+                android:text="Upload Profile Picture"
+                android:textAllCaps="false"
+                android:textColor="@color/navy_primary"
+                android:backgroundTint="#E8EEF8" />
+
+            <!-- Student Name -->
+            <TextView
+                android:id="@+id/tvProfileName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Student Name"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy_primary"
+                android:layout_marginTop="15dp" />
+
+            <!-- Email -->
+            <TextView
+                android:id="@+id/tvProfileEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="student@email.com"
+                android:textSize="14sp"
+                android:textColor="@color/grey_text"
+                android:layout_marginTop="6dp" />
+
+            <!-- Phone -->
+            <TextView
+                android:id="@+id/tvProfilePhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Phone number"
+                android:textSize="14sp"
+                android:textColor="@color/grey_text"
+                android:layout_marginTop="6dp" />
+
+            <!-- Edit Profile Button -->
+            <Button
+                android:id="@+id/btnEditProfile"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="22dp"
+                android:text="EDIT PROFILE"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:backgroundTint="@color/navy_primary" />
+
+        </LinearLayout>
+
+        <!-- Notifications Button -->
+        <Button
+            android:id="@+id/btnNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="20dp"
+            android:text="MY NOTIFICATIONS"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/navy_primary" />
+
+        <!-- Change Password -->
+        <Button
+            android:id="@+id/btnChangePassword"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:text="CHANGE PASSWORD"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="@color/navy_primary"
+            android:backgroundTint="@color/white" />
+
+        <!-- Logout -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:text="LOG OUT"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#C94C4C" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp" />
+
+    </LinearLayout>
+</ScrollView>
+
+
+
+

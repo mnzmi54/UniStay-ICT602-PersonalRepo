@@ -1,0 +1,20 @@
+<resources>
+    <style name="Theme.UniStay"
+        parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <!-- AppCompat / Material theme colors -->
+        <item name="colorPrimary">@color/navy_primary</item>
+        <item name="colorPrimaryVariant">@color/navy_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/navy_primary</item>
+
+        <!-- Framework attributes -->
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/navy_primary</item>
+        <item name="android:statusBarColor">@color/navy_primary</item>
+        <item name="android:navigationBarColor">@color/navy_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/background</item>
+
+    </style>
+</resources>

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/white"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <!-- Back Button -->
+    <TextView
+        android:id="@+id/tvBack"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:text="‹"
+        android:textSize="34sp"
+        android:textColor="@color/navy_primary"
+        android:gravity="center_vertical"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- UniStay Logo -->
+    <ImageView
+        android:layout_width="75dp"
+        android:layout_height="75dp"
+        android:src="@drawable/unistay_logo"
+        android:scaleType="fitCenter"
+        android:contentDescription="UniStay Logo"
+        android:layout_marginTop="2dp" />
+
+    <!-- Heading -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CREATE ACCOUNT"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="@color/navy_primary"
+        android:gravity="center"
+        android:layout_marginTop="6dp" />
+
+    <!-- Subtitle -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Join UniStay today"
+        android:textSize="13sp"
+        android:textColor="@color/grey_text"
+        android:gravity="center"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Full Name -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Full Name"
+        android:textStyle="bold"
+        android:textColor="@color/dark_text"
+        android:textSize="13sp"
+        android:layout_marginBottom="5dp" />
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="@drawable/input_background"
+        android:hint="Enter your full name"
+        android:padding="10dp"
+        android:textSize="13sp"
+        android:inputType="textPersonName"
+        android:singleLine="true" />
+
+    <!-- Student ID -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Student ID"
+        android:textStyle="bold"
+        android:textColor="@color/dark_text"
+        android:textSize="13sp"
+        android:layout_marginTop="9dp"
+        android:layout_marginBottom="5dp" />
+
+    <EditText
+        android:id="@+id/etStudentID"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="@drawable/input_background"
+        android:hint="Enter your student ID"
+        android:padding="10dp"
+        android:textSize="13sp"
+        android:inputType="text"
+        android:singleLine="true" />
+
+    <!-- Email Address -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Email Address"
+        android:textStyle="bold"
+        android:textColor="@color/dark_text"
+        android:textSize="13sp"
+        android:layout_marginTop="9dp"
+        android:layout_marginBottom="5dp" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="@drawable/input_background"
+        android:hint="Enter your email address"
+        android:padding="10dp"
+        android:textSize="13sp"
+        android:inputType="textEmailAddress"
+        android:singleLine="true" />
+
+    <!-- Password -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Password"
+        android:textStyle="bold"
+        android:textColor="@color/dark_text"
+        android:textSize="13sp"
+        android:layout_marginTop="9dp"
+        android:layout_marginBottom="5dp" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="@drawable/input_background"
+        android:hint="Create a password (min. 8 characters)"
+        android:padding="10dp"
+        android:textSize="13sp"
+        android:inputType="textPassword"
+        android:singleLine="true" />
+
+    <!-- Confirm Password -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Confirm Password"
+        android:textStyle="bold"
+        android:textColor="@color/dark_text"
+        android:textSize="13sp"
+        android:layout_marginTop="9dp"
+        android:layout_marginBottom="5dp" />
+
+    <EditText
+        android:id="@+id/etConfirmPassword"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="@drawable/input_background"
+        android:hint="Re-enter your password"
+        android:padding="10dp"
+        android:textSize="13sp"
+        android:inputType="textPassword"
+        android:singleLine="true" />
+
+    <!-- Register Button -->
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="CREATE ACCOUNT"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/navy_primary"
+        android:layout_marginTop="14dp" />
+
+    <!-- Login Link -->
+    <TextView
+        android:id="@+id/tvLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Already have an account? Sign In"
+        android:textSize="13sp"
+        android:textColor="@color/navy_secondary"
+        android:gravity="center"
+        android:padding="8dp"
+        android:layout_marginTop="4dp"
+        android:clickable="true"
+        android:focusable="true" />
+
+</LinearLayout>

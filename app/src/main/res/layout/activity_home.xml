@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!-- MAIN HOME CONTENT -->
+    <LinearLayout
+        android:id="@+id/mainContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@color/background">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:paddingTop="18dp"
+                android:paddingBottom="24dp">
+
+                <!-- HEADER -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <!-- HAMBURGER MENU -->
+                    <ImageButton
+                        android:id="@+id/btnMenu"
+                        android:layout_width="42dp"
+                        android:layout_height="42dp"
+                        android:background="@android:color/transparent"
+                        android:src="@android:drawable/ic_menu_sort_by_size"
+                        android:scaleType="centerInside"
+                        android:padding="9dp"
+                        android:tint="@color/navy_primary"
+                        android:contentDescription="Open navigation menu" />
+
+
+                    <!-- WELCOME MESSAGE -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="9dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="WELCOME BACK"
+                            android:textColor="@color/grey_text"
+                            android:textSize="10sp"
+                            android:textStyle="bold"
+                            android:letterSpacing="0.1" />
+
+                        <TextView
+                            android:id="@+id/tvWelcomeName"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:text="User"
+                            android:textColor="@color/navy_primary"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <!-- NOTIFICATIONS -->
+                    <ImageButton
+                        android:id="@+id/btnNotifications"
+                        android:layout_width="42dp"
+                        android:layout_height="42dp"
+                        android:background="@drawable/input_background"
+                        android:src="@android:drawable/ic_popup_reminder"
+                        android:scaleType="centerInside"
+                        android:padding="10dp"
+                        android:tint="@color/navy_primary"
+                        android:contentDescription="Notifications" />
+
+                </LinearLayout>
+
+                <!-- HERO BANNER -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:background="@drawable/home_banner_background"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="YOUR NEW HOME"
+                        android:textColor="@color/white"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.12" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Explore accommodation near UiTM Shah Alam."
+                        android:textColor="@color/white"
+                        android:textSize="13sp"
+                        android:lineSpacingExtra="2dp" />
+
+                </LinearLayout>
+
+                <!-- SEARCH HEADING -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="25dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Find accommodation"
+                        android:textColor="@color/dark_text"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:text="Search your ideal place"
+                        android:textColor="@color/grey_text"
+                        android:textSize="11sp" />
+
+                </LinearLayout>
+
+                <!-- SEARCH AND FILTER -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/etSearch"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/input_background"
+                        android:drawableStart="@android:drawable/ic_menu_search"
+                        android:drawablePadding="8dp"
+                        android:hint="Search accommodation..."
+                        android:padding="12dp"
+                        android:singleLine="true"
+                        android:textColor="@color/dark_text"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnFilter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="50dp"
+                        android:layout_marginStart="8dp"
+                        android:backgroundTint="@color/navy_primary"
+                        android:minWidth="0dp"
+                        android:paddingStart="15dp"
+                        android:paddingEnd="15dp"
+                        android:text="FILTER"
+                        android:textColor="@color/white"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <!-- CATEGORY SECTION -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="25dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Browse by category"
+                        android:textColor="@color/dark_text"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:text="Choose your preferred room type"
+                        android:textColor="@color/grey_text"
+                        android:textSize="11sp" />
+
+                    <!-- CATEGORY BUTTONS -->
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:scrollbars="none">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/tvCategoryAll"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/category_selected"
+                                android:paddingStart="19dp"
+                                android:paddingEnd="19dp"
+                                android:paddingTop="11dp"
+                                android:paddingBottom="11dp"
+                                android:text="All"
+                                android:textColor="@color/white"
+                                android:textSize="12sp"
+                                android:textStyle="bold"
+                                android:clickable="true"
+                                android:focusable="true" />
+
+                            <TextView
+                                android:id="@+id/tvCategorySingle"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="9dp"
+                                android:background="@drawable/category_unselected"
+                                android:padding="11dp"
+                                android:text="Single Room"
+                                android:textColor="@color/navy_primary"
+                                android:textSize="12sp"
+                                android:clickable="true"
+                                android:focusable="true" />
+
+                            <TextView
+                                android:id="@+id/tvCategoryShared"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="9dp"
+                                android:background="@drawable/category_unselected"
+                                android:padding="11dp"
+                                android:text="Shared Room"
+                                android:textColor="@color/navy_primary"
+                                android:textSize="12sp"
+                                android:clickable="true"
+                                android:focusable="true" />
+
+                            <TextView
+                                android:id="@+id/tvCategoryApartment"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="9dp"
+                                android:background="@drawable/category_unselected"
+                                android:padding="11dp"
+                                android:text="Apartment"
+                                android:textColor="@color/navy_primary"
+                                android:textSize="12sp"
+                                android:clickable="true"
+                                android:focusable="true" />
+
+                        </LinearLayout>
+
+                    </HorizontalScrollView>
+
+                </LinearLayout>
+
+                <!-- RECOMMENDED STAYS -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="28dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Recommended stays"
+                            android:textColor="@color/dark_text"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:text="Places you might love"
+                            android:textColor="@color/grey_text"
+                            android:textSize="11sp" />
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Near UiTM"
+                        android:textColor="@color/navy_secondary"
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
+
+                <!-- DYNAMIC ACCOMMODATION LISTINGS -->
+                <LinearLayout
+                    android:id="@+id/listingContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:orientation="vertical" />
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </LinearLayout>
+
+    <!-- SIDEBAR OVERLAY -->
+    <View
+        android:id="@+id/drawerOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66000000"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- SIDE NAVIGATION DRAWER -->
+    <LinearLayout
+        android:id="@+id/sideDrawer"
+        android:layout_width="285dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:elevation="16dp"
+        android:padding="20dp"
+        android:visibility="gone">
+
+        <!-- DRAWER HEADER -->
+        <ImageView
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginTop="35dp"
+            android:src="@drawable/unistay_logo"
+            android:scaleType="fitCenter"
+            android:contentDescription="UniStay Logo" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="UniStay"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy_primary" />
+
+        <TextView
+            android:id="@+id/tvDrawerName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome, Student"
+            android:textSize="13sp"
+            android:textColor="@color/grey_text"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="25dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E8EDF3" />
+
+        <!-- HOME -->
+        <Button
+            android:id="@+id/drawerHome"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:text="⌂   Home"
+            android:textAllCaps="false"
+            android:textColor="@color/navy_primary"
+            android:backgroundTint="@color/white" />
+
+        <!-- FAVOURITES -->
+        <Button
+            android:id="@+id/drawerFavourites"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:gravity="center_vertical"
+            android:text="♡   My Favourites"
+            android:textAllCaps="false"
+            android:textColor="@color/navy_primary"
+            android:backgroundTint="@color/white" />
+
+        <!-- NOTIFICATIONS -->
+        <Button
+            android:id="@+id/drawerNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:gravity="center_vertical"
+            android:text="♧   Notifications"
+            android:textAllCaps="false"
+            android:textColor="@color/navy_primary"
+            android:backgroundTint="@color/white" />
+
+        <!-- PROFILE -->
+        <Button
+            android:id="@+id/drawerProfile"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:gravity="center_vertical"
+            android:text="☻   My Profile"
+            android:textAllCaps="false"
+            android:textColor="@color/navy_primary"
+            android:backgroundTint="@color/white" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="10dp"
+            android:background="#E8EDF3" />
+
+        <!-- LOGOUT -->
+        <Button
+            android:id="@+id/drawerLogout"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:gravity="center_vertical"
+            android:text="↪   Logout"
+            android:textAllCaps="false"
+            android:textColor="#D9534F"
+            android:backgroundTint="@color/white" />
+
+    </LinearLayout>
+
+</FrameLayout>
